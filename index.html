@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Sales Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <span class="neon-text cyan">NEXUS</span>
+                <span class="neon-text pink">ANALYTICS</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active">Dashboard</li>
+                <li>Reports</li>
+                <li>Customers</li>
+                <li>Products</li>
+                <li>Team</li>
+                <li>Settings</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Top Header -->
+            <header class="top-header">
+                <h1 class="page-title">Overview</h1>
+                <div class="controls">
+                    <select class="glass-select">
+                        <option>All Regions</option>
+                        <option>North America</option>
+                        <option>Europe</option>
+                        <option>Asia Pacific</option>
+                    </select>
+                    <input type="date" class="glass-input" value="2026-05-09">
+                </div>
+            </header>
+
+            <!-- KPI Cards -->
+            <section class="kpi-grid">
+                <div class="kpi-card glass-panel">
+                    <div class="kpi-title">Total Revenue</div>
+                    <div class="kpi-value cyan-text">$1,284,500</div>
+                    <div class="kpi-trend positive">+14.5% vs last month</div>
+                </div>
+                <div class="kpi-card glass-panel">
+                    <div class="kpi-title">Monthly Sales</div>
+                    <div class="kpi-value pink-text">8,432</div>
+                    <div class="kpi-trend positive">+5.2% vs last month</div>
+                </div>
+                <div class="kpi-card glass-panel">
+                    <div class="kpi-title">Active Customers</div>
+                    <div class="kpi-value purple-text">12,190</div>
+                    <div class="kpi-trend negative">-1.8% vs last month</div>
+                </div>
+                <div class="kpi-card glass-panel">
+                    <div class="kpi-title">Avg Order Value</div>
+                    <div class="kpi-value cyan-text">$152.30</div>
+                    <div class="kpi-trend positive">+8.4% vs last month</div>
+                </div>
+            </section>
+
+            <!-- Charts Grid -->
+            <section class="charts-grid">
+                
+                <!-- Line Chart: Full width -->
+                <div class="chart-container glass-panel span-full">
+                    <h2 class="chart-title">Revenue Trends (YTD)</h2>
+                    <canvas id="revenueLineChart"></canvas>
+                </div>
+
+                <!-- Bar Chart -->
+                <div class="chart-container glass-panel">
+                    <h2 class="chart-title">Monthly Sales Volume</h2>
+                    <canvas id="salesBarChart"></canvas>
+                </div>
+
+                <!-- Pie Chart -->
+                <div class="chart-container glass-panel">
+                    <h2 class="chart-title">Sales by Category</h2>
+                    <canvas id="categoryPieChart"></canvas>
+                </div>
+
+                <!-- Doughnut Chart -->
+                <div class="chart-container glass-panel">
+                    <h2 class="chart-title">Regional Distribution</h2>
+                    <canvas id="regionDoughnutChart"></canvas>
+                </div>
+
+                <!-- Radar Chart -->
+                <div class="chart-container glass-panel">
+                    <h2 class="chart-title">Team Performance Metrics</h2>
+                    <canvas id="teamRadarChart"></canvas>
+                </div>
+
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
